@@ -1,3 +1,9 @@
+<!-- xano-template-links: written by xano-templates scripts/template-repo.sh -->
+[![Try in Xano Studio](https://app.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.xano.com/try?repo=xano-labs/template-atelier-ai-studio&ref=embed)
+
+**Live page and video:** https://atelier.xano-template-test.com/
+<!-- /xano-template-links -->
+
 # Atelier
 
 An AI studio for a business team: try every Xano AI model, save what works as recipes, keep everything you make, ask your own documents, and stay inside a budget.
