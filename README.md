@@ -1,5 +1,5 @@
 <!-- xano-template-links: written by xano-templates scripts/template-repo.sh -->
-[![Try in Xano Studio](https://app.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.xano.com/try?repo=xano-labs/template-atelier-ai-studio&ref=embed)
+[![Try in Xano Studio](https://app.dev.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.dev.xano.com/try?repo=xano-labs/template-atelier-ai-studio&ref=embed)
 
 **Live page and video:** https://atelier.xano-template-test.com/
 <!-- /xano-template-links -->
